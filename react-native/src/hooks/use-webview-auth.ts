@@ -13,7 +13,9 @@ interface UseWebViewAuthState {
 }
 
 export function useWebViewAuth() {
-  const webViewRef = useRef<WebView>(null);
+  // shortcut: react-native-webview 14.0.1 の型は既定の P = undefined で props が never になるので P を明示する。
+  // 直った 16.0.0 以降を Expo SDK が採用したら外す (https://github.com/react-native-webview/react-native-webview/issues/4062)
+  const webViewRef = useRef<WebView<unknown>>(null);
   const [state, setState] = useState<UseWebViewAuthState>({
     isBinding: false,
     error: null,

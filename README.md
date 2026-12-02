@@ -48,7 +48,7 @@ React SPA が In-App SDK でアプリ内かどうかや KLON への対応を判�
 - Go サンプル・ミニアプリ: Go 1.26.10 以降 (KLON Go SDK の要件)
 - ミニアプリ: 上記に加えて Node.js 22 以降と pnpm
 - TypeScript サンプル: Node.js 22 以降と pnpm
-- React Native サンプル: Node.js 22 以降と pnpm、および iOS / Android の実機かシミュレータ
+- React Native サンプル: Node.js 22.13 以降 (24 系は 24.3 以降。23 と 25 は Expo SDK 58 の対象外) と pnpm、および iOS / Android の実機かシミュレータ
 
 ### 環境変数 (サーバーサイドサンプル)
 
