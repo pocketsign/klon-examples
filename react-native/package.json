@@ -36,14 +36,14 @@
     "react-native-quick-crypto": "^1.1.5",
     "react-native-reanimated": "4.3.1",
     "react-native-safe-area-context": "~5.7.0",
-    "react-native-screens": "~4.25.2",
+    "react-native-screens": "~4.26.2",
     "react-native-webview": "13.16.1"
   },
   "devDependencies": {
     "@types/react": "~19.2.15",
     "eslint": "^9.39.4",
     "eslint-config-expo": "~56.0.4",
-    "oxfmt": "^0.52.0",
+    "oxfmt": "^0.81.0",
     "typescript": "~6.0.3"
   },
   "packageManager": "pnpm@11.9.0"
