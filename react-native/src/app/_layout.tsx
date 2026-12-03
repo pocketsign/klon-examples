@@ -8,7 +8,11 @@ export default function RootLayout() {
     <>
       <Stack>
         <Stack.Screen name="index" options={{ title: "Home" }} />
-        <Stack.Screen name="l3-service" options={{ title: "L3 Service" }} />
+        {/* ScrollView のない画面は、iOS 26 以降の透過ヘッダーの下に内容が潜らないよう不透明にする */}
+        <Stack.Screen
+          name="l3-service"
+          options={{ title: "L3 Service", headerTransparent: false }}
+        />
         <Stack.Screen name="callback" options={{ headerShown: false }} />
       </Stack>
       <StatusBar style="auto" />
