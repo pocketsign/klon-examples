@@ -48,5 +48,5 @@
     "oxfmt": "^0.81.0",
     "typescript": "~6.0.3"
   },
-  "packageManager": "pnpm@11.9.0"
+  "packageManager": "pnpm@12.29.0"
 }
