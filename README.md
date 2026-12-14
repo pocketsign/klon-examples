@@ -46,9 +46,11 @@ React SPA が In-App SDK でアプリ内かどうかや KLON への対応を判�
 - 登録したクライアントのリダイレクト URI に、サンプルで使う URI が含まれていること
   (サーバーサイドは既定で `http://localhost:8080/callback`、React Native は `klon-example-app://callback`)
 - Go サンプル・ミニアプリ: Go 1.26.10 以降 (KLON Go SDK の要件)
-- ミニアプリ: 上記に加えて Node.js 22 以降と pnpm
-- TypeScript サンプル: Node.js 22 以降と pnpm
-- React Native サンプル: Node.js 22.13 以降 (24 系は 24.3 以降。23 と 25 は Expo SDK 58 の対象外) と pnpm、および iOS / Android の実機かシミュレータ
+- ミニアプリ: 上記に加えて Node.js 22 以降と pnpm 11.28.5 以降
+- TypeScript サンプル: Node.js 22 以降と pnpm 11.28.5 以降
+- React Native サンプル: Node.js 22.13 以降 (24 系は 24.3 以降。23 と 25 は Expo SDK 58 の対象外) と pnpm 11.28.5 以降、および iOS / Android の実機かシミュレータ
+
+pnpm は、各サンプルの `package.json` の `packageManager` に書いた版に自動で切り替わります。
 
 ### 環境変数 (サーバーサイドサンプル)
 
